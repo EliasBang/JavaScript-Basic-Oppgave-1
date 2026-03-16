@@ -25,8 +25,10 @@ const når du definerer variablene.
 ******************************************************************************/
 
 // Skriv koden for oppgave 2 her
-let is_user_active = true;
-const user_id = "Ae97g1pPPmgFrP";
+const userId = "Ae97g1pPPmgFrP";    // String
+const subscriptionTier = 2;         // Number
+let isUserActive = true;            // Boolean
+let friends = ["Josh", "Gosh", "Bosh"]; // Array
 
 /******************************************************************************
 OPPGAVE 3
@@ -44,7 +46,7 @@ apples -= 2;    // Was hungry so ate some apples.
 
 apples += 5;     // Went to the store and bought more.
 
-let homeless_people = apples /= 2;     // Met some homeless people on the way home and gave them 2 apples each.
+let halvingItems = apples /= 2;     // Met some homeless people on the way home and gave them 2 apples each.
 
 apples *= 2;     // In return the homeless people told me about a store where they had a 2 for 1 sale on apples.
 
@@ -78,7 +80,7 @@ let userIsBlocked = false;
 let goToPage = "";
 
 // Skriv koden for oppgave 4 her
-if (userName != "" || userAge >= 18 || !userIsBlocked) {
+if (userName != "" && userAge >= 18 && !userIsBlocked) {
     userIsLoggedIn = true;
     goToPage = "/home";
 
